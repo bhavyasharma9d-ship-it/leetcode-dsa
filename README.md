@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0042-trapping-rain-water) |
+| [0078-subsets](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0078-subsets) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Matrix
 |  |
@@ -169,4 +171,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2256-minimum-average-difference) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
