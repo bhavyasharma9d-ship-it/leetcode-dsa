@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0682-baseball-game](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0682-baseball-game) |
 | [2256-minimum-average-difference](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0067-add-binary) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1201-ugly-number-iii](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3411-maximum-subarray-with-equal-products) |
