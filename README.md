@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0042-trapping-rain-water) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0141-linked-list-cycle](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0141-linked-list-cycle) |
+| [0567-permutation-in-string](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0647-palindromic-substrings) |
 | [0844-backspace-string-compare](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0844-backspace-string-compare) |
 ## Stack
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0067-add-binary) |
+| [0567-permutation-in-string](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0647-palindromic-substrings) |
 | [0844-backspace-string-compare](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0567-permutation-in-string) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Enumeration
 |  |
@@ -180,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0036-valid-sudoku) |
 | [0141-linked-list-cycle](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0141-linked-list-cycle) |
+| [0567-permutation-in-string](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0567-permutation-in-string) |
 | [2295-replace-elements-in-an-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
