@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0496-next-greater-element-i](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0739-daily-temperatures) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0844-backspace-string-compare) |
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0739-daily-temperatures) |
 ## Greedy
 |  |
@@ -188,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0036-valid-sudoku) |
 | [0141-linked-list-cycle](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0141-linked-list-cycle) |
+| [0496-next-greater-element-i](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0567-permutation-in-string) |
 | [2295-replace-elements-in-an-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 ## Floyd's Cycle Finding Algorithm
