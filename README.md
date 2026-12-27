@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2390-removing-stars-from-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |
