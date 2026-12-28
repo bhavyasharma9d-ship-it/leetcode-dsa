@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0647-palindromic-substrings) |
 | [0844-backspace-string-compare](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0844-backspace-string-compare) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Stack
 |  |
 | ------- |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0844-backspace-string-compare) |
 | [2295-replace-elements-in-an-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2390-removing-stars-from-a-string](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2390-removing-stars-from-a-string) |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3842-toggle-light-bulbs) |
