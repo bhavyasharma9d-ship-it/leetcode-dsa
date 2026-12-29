@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0739-daily-temperatures) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1992-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2256-minimum-average-difference) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0647-palindromic-substrings) |
 | [0844-backspace-string-compare](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0844-backspace-string-compare) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Stack
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3842-toggle-light-bulbs) |
@@ -177,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [1201-ugly-number-iii](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1201-ugly-number-iii) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
