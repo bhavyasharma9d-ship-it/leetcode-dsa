@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2256-minimum-average-difference](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2262-total-appeal-of-a-string](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2262-total-appeal-of-a-string) |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0141-linked-list-cycle) |
 | [0496-next-greater-element-i](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/0567-permutation-in-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -244,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bhavyasharma9d-ship-it/leetcode-dsa/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Brainteaser
 |  |
